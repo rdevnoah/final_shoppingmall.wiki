@@ -707,7 +707,7 @@ ERD Diagram은 차주의 과제 (**2주차-가상 데이터 처리 모델링** )
 
 쿼리의 select와 insert문을 통해 바로 암복호화가 가능한 방법인 (2), (3) 을 통해 구현하며, 그 중 성능이 더 나은 방안으로 도입한다. 
 
-##### 두 가지 방안의 간단한 Mok DB와 Mok Test는 [링크]()에 정리한다.
+##### 두 가지 방안의 간단한 Mok DB와 Mok Test는 [링크](https://github.com/rdevnoah/final_shoppingmall/wiki/MyBatis-vs-postgreSQL-%EC%95%94%ED%98%B8%ED%99%94-%EC%84%B1%EB%8A%A5-%EB%B6%84%EC%84%9D)에 정리한다.
 
 
 
