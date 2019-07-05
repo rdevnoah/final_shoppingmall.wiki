@@ -224,16 +224,16 @@ public class IdCipherTypeHandler extends AbstractCipherTypeHandler {
 그리고 mybatis의 configuration 파일에서 TypeHandler를 추가해야한다.
 
 ```xml
-		<typeAliases>
-			<typeAlias type="com.cafe24.mybatistest.handler.IdCipherTypeHandler" alias="IdCipherTypeHandler"/>
-			<typeAlias type="com.cafe24.mybatistest.handler.NameCipherTypeHandler" alias="NameCipherTypeHandler"/>
-			<package name="com.cafe24.mybatistest.vo"/>
-    </typeAliases>
-    
-    <typeHandlers>
-    	<typeHandler handler="com.cafe24.mybatistest.handler.IdCipherTypeHandler"/>
-    	<typeHandler handler="com.cafe24.mybatistest.handler.NameCipherTypeHandler"/>
-    </typeHandlers>
+<typeAliases>
+  <typeAlias type="com.cafe24.mybatistest.handler.IdCipherTypeHandler" alias="IdCipherTypeHandler"/>
+  <typeAlias type="com.cafe24.mybatistest.handler.NameCipherTypeHandler" alias="NameCipherTypeHandler"/>
+  <package name="com.cafe24.mybatistest.vo"/>
+</typeAliases>
+
+<typeHandlers>
+  <typeHandler handler="com.cafe24.mybatistest.handler.IdCipherTypeHandler"/>
+  <typeHandler handler="com.cafe24.mybatistest.handler.NameCipherTypeHandler"/>
+</typeHandlers>
 ```
 
 
