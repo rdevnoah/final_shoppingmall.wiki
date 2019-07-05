@@ -71,14 +71,10 @@ mok > select no, convert_from(decrypt(decode(id,'hex'),'abcdefghijklmnop','aes')
 
   ```mysql
   # Encryption
-  mok > insert into mok1 values(default, 
-  						encode(encrypt(convert_to('aaa','utf8'),convert_to('abcdefghijklmnop','utf8'), 'aes'),'hex'),
-  						encode(encrypt(convert_to('김영호','utf8'),convert_to('abcdefghijklmnop','utf8'), 'aes'),'hex'));
+  mok > insert into mok1 values(default, encode(encrypt(convert_to('aaa','utf8'),convert_to('abcdefghijklmnop','utf8'), 'aes'),'hex'), encode(encrypt(convert_to('김영호','utf8'),convert_to('abcdefghijklmnop','utf8'), 'aes'),'hex'));
   						
   # Decryption						
-  mok > select no, 
-  						convert_from(decrypt(decode(id,'hex'),convert_to('abcdefghijklmnop','utf8'),'aes'),'utf8') as id, 
-  						convert_from(decrypt(decode(name,'hex'),convert_to('abcdefghijklmnop','utf8'),'aes'),'utf8') as name from mok1;
+  mok > select no, convert_from(decrypt(decode(id,'hex'),convert_to('abcdefghijklmnop','utf8'),'aes'),'utf8') as id, convert_from(decrypt(decode(name,'hex'),convert_to('abcdefghijklmnop','utf8'),'aes'),'utf8') as name from mok1;
   ```
 
   즉, 모든 데이터를 `encrypt()` `decrypt()` 함수의 파라메터 형과 정확하게 일치시켜줘야 한다. (명시적으로)
