@@ -782,3 +782,4 @@ ERD Diagram은 차주의 과제 (**2주차-가상 데이터 처리 모델링** )
 - J2EE Session, Spring Session 
 - 테스트 환경 구축
 
+- **ERD 다시 생각 ~ 늦어도 7/9까지**
